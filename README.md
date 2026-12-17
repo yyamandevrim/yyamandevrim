@@ -24,7 +24,8 @@
 <a href="https://hashnode.com/@yamandevrim" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hashnode.svg" alt="@yamandevrim" height="30" width="40" /></a>
 <a href="https://medium.com/@yamandevrim" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@yamandevrim" height="30" width="40" /></a>
 <a href="https://codeforces.com/profile/yamandevrim" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="yamandevrim" height="30" width="40" /></a>-->
-
+  
+<!-- 
 </p>
 <br>
 <h3 align="center">Skills:</h3> 
@@ -34,15 +35,15 @@
   </a><br>
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=js,ts,nodejs,nextjs,tailwind,bootstrap,html,css,vercel" />
-  </a><!--<br>
+  </a><br>
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=py,c,cpp,arduino,bash,cmake,vim,github,linux" />
-  </a>-->
-
+  </a>
+--
 </p>
 
-<!-- 
 
-I used this (https://rahuldkjain.github.io/gh-profile-readme-generator/) badboi to create my md
+<!-- 
+I used this (https://rahuldkjain.github.io/gh-profile-readme-generator/) to create my md
 
 -->
